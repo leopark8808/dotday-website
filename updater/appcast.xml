@@ -5,11 +5,11 @@
     <description>Most recent changes with links to updates</description>
     <language>en</language>
     <item>
-      <title>DotDay 2.3.0.0</title>
-      <pubDate>Thu, 03 Dec 2026 23:09:04 +09:00</pubDate>
-      <sparkle:version>2.3.0.0</sparkle:version>
-      <sparkle:shortVersionString>2.3.0.0</sparkle:shortVersionString>
-      <enclosure url="https://github.com/leopark8808/dotday-releases/releases/download/v2.3.0.0/DotDay-Setup-2.3.0.0.exe" sparkle:version="2.3.0.0" sparkle:shortVersionString="2.3.0.0" length="55678103" sparkle:os="windows" type="application/x-msdos-program" sparkle:criticalUpdate="false" sparkle:signature="DqGcTqxTHt724iBrMSzr6vonQ145++X4GtOt9U45s3BRzTOsqfw4MhQreblpmAsZQUty4fYNLF6sjCTJKk22BQ==" />
+      <title>DotDay 2.4.0.0</title>
+      <pubDate>Wed, 23 Dec 2026 02:40:59 +09:00</pubDate>
+      <sparkle:version>2.4.0.0</sparkle:version>
+      <sparkle:shortVersionString>2.4.0.0</sparkle:shortVersionString>
+      <enclosure url="https://github.com/leopark8808/dotday-releases/releases/download/v2.4.0.0/DotDay-Setup-2.4.0.0.exe" sparkle:version="2.4.0.0" sparkle:shortVersionString="2.4.0.0" length="55689436" sparkle:os="windows" type="application/x-msdos-program" sparkle:criticalUpdate="false" sparkle:signature="kPDYppf2g/MzJGbkRrnNFshSKLqIB3ILYFJWg+sIAlKIrwKtrojsAu9cqYVf9HttbYKsNMyVG3zIh3G7u4q0Cg==" />
     </item>
   </channel>
 </rss>
